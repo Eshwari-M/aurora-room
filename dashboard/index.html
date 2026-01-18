@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aurora Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Room Dashboard -->
+<div class="room" id="room">
+    <h1>Aurora Room</h1>
+    <h2 id="mode">Mode: Neutral</h2>
+
+    <div class="data-box">
+        <p>Temperature: <span id="temp">--</span> °C</p>
+        <p>Light Level: <span id="light">--</span> %</p>
+        <p>Motion: <span id="motion">--</span></p>
+    </div>
+
+    <button onclick="stopAllSounds()" class="stop-btn">Stop Sound</button>
+</div>
+
+<!-- Floating Chatbot -->
+<div class="chat-container">
+    <h3>Aurora Assistant 🌙</h3>
+    <div id="chat-box"></div>
+
+    <input type="text" id="user-input" placeholder="Tell me how you feel..." />
+    <button onclick="sendMessage()">Send</button>
+</div>
+
+<!-- Audio Elements -->
+<audio id="sound-rain" loop>
+  <source src="../assets/sounds/rain.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="sound-party" loop>
+  <source src="../assets/sounds/coffee.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="sound-night" loop>
+  <source src="../assets/sounds/ocean.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="sound-neutral" loop>
+  <source src="../assets/sounds/horizon.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+<script src="dashboard.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.room {
+    width: 500px;
+    height: 400px;
+    border-radius: 20px;
+    text-align: center;
+    padding-top: 30px;
+    transition: background 1s;
+    box-shadow: 0 0 30px rgba(255,255,255,0.2);
+}
+
+.data-box {
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+/* 🌙 Animated Room Modes */
+
+.neutral {
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #fad0c4);
+    background-size: 400% 400%;
+    animation: sunrise 18s ease infinite;
+}
+
+.calm {
+    background: linear-gradient(-45deg, #2b5876, #4e4376, #2b5876, #4e4376);
+    background-size: 400% 400%;
+    animation: calmFlow 25s ease infinite;
+}
+
+.party {
+    background: linear-gradient(-45deg, #ff512f, #dd2476, #1fa2ff, #12d8fa);
+    background-size: 400% 400%;
+    animation: partyWave 8s ease infinite;
+}
+
+.rest {
+    background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e);
+    background-size: 400% 400%;
+    animation: nightGlow 30s ease infinite;
+}
+
+/* 🎞️ Animations */
+
+@keyframes sunrise {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+@keyframes calmFlow {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+@keyframes partyWave {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+@keyframes nightGlow {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.stop-btn {
+    margin-top: 20px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ffffffaa;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+.stop-btn:hover {
+    background: #ffffff;
+}
+
+.chat-container {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 320px;
+    background: #1a1a2e;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.15);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#chat-box {
+    height: 180px;
+    overflow-y: auto;
+    background: #0f0f24;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+#user-input {
+    width: 65%;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+}
+
+.chat-container button {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    background: #5f5fff;
+    color: white;
+    cursor: pointer;
+}
