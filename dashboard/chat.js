@@ -1,5 +1,5 @@
 // MQTT broker
-const brokerChat = "ws://test.mosquitto.org:8080/mqtt";
+const brokerChat = "wss://broker.hivemq.com:8884/mqtt";
 const topicModeChat = "eshwari/room/control/mode";
 
 

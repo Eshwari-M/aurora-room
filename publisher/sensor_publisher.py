@@ -3,7 +3,7 @@ import random
 import paho.mqtt.client as mqtt
 
 # MQTT Broker Details
-BROKER = "test.mosquitto.org"
+BROKER = "broker.hivemq.com"
 PORT = 1883
 
 # Topics

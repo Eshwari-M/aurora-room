@@ -1,5 +1,5 @@
 // MQTT Broker over WebSocket
-const broker = "ws://test.mosquitto.org:8080/mqtt";
+const broker = "wss://broker.hivemq.com:8884/mqtt";
 
 // Topics
 const topicTemp = "eshwari/room/temperature";
